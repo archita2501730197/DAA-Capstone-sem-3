@@ -1,0 +1,281 @@
+{
+  "depot": "Hub_Central",
+  "nodes": {
+    "Hub_Central": {
+      "name": "Central Logistics Hub (Depot)",
+      "x": 50,
+      "y": 50,
+      "type": "depot"
+    },
+    "Zone_North": {
+      "name": "North Business District",
+      "x": 50,
+      "y": 85,
+      "type": "commercial"
+    },
+    "Zone_South": {
+      "name": "South Tech Park",
+      "x": 50,
+      "y": 15,
+      "type": "commercial"
+    },
+    "Zone_East": {
+      "name": "East Residential Heights",
+      "x": 85,
+      "y": 50,
+      "type": "residential"
+    },
+    "Zone_West": {
+      "name": "West Harbor & Docks",
+      "x": 15,
+      "y": 50,
+      "type": "industrial"
+    },
+    "Zone_NorthEast": {
+      "name": "North-East University Campus",
+      "x": 75,
+      "y": 80,
+      "type": "education"
+    },
+    "Zone_NorthWest": {
+      "name": "North-West Suburbs",
+      "x": 25,
+      "y": 80,
+      "type": "residential"
+    },
+    "Zone_SouthEast": {
+      "name": "South-East Medical Center",
+      "x": 75,
+      "y": 20,
+      "type": "healthcare"
+    },
+    "Zone_SouthWest": {
+      "name": "South-West Airport Cargo",
+      "x": 25,
+      "y": 20,
+      "type": "logistics"
+    },
+    "Zone_MidEast": {
+      "name": "Mid-East Commercial Plaza",
+      "x": 65,
+      "y": 55,
+      "type": "commercial"
+    },
+    "Zone_MidWest": {
+      "name": "Mid-West Downtown",
+      "x": 35,
+      "y": 45,
+      "type": "commercial"
+    },
+    "Zone_MidNorth": {
+      "name": "Mid-North Transit Station",
+      "x": 48,
+      "y": 68,
+      "type": "transit"
+    },
+    "Zone_MidSouth": {
+      "name": "Mid-South Industrial Estate",
+      "x": 52,
+      "y": 32,
+      "type": "industrial"
+    }
+  },
+  "edges": [
+    [
+      "Hub_Central",
+      "Zone_MidNorth",
+      4.2
+    ],
+    [
+      "Hub_Central",
+      "Zone_MidSouth",
+      4.5
+    ],
+    [
+      "Hub_Central",
+      "Zone_MidEast",
+      3.8
+    ],
+    [
+      "Hub_Central",
+      "Zone_MidWest",
+      3.5
+    ],
+    [
+      "Zone_MidNorth",
+      "Zone_North",
+      4.8
+    ],
+    [
+      "Zone_MidNorth",
+      "Zone_NorthEast",
+      6.1
+    ],
+    [
+      "Zone_MidNorth",
+      "Zone_NorthWest",
+      5.9
+    ],
+    [
+      "Zone_MidSouth",
+      "Zone_South",
+      4.6
+    ],
+    [
+      "Zone_MidSouth",
+      "Zone_SouthEast",
+      5.8
+    ],
+    [
+      "Zone_MidSouth",
+      "Zone_SouthWest",
+      6.2
+    ],
+    [
+      "Zone_MidEast",
+      "Zone_East",
+      5.0
+    ],
+    [
+      "Zone_MidEast",
+      "Zone_NorthEast",
+      6.5
+    ],
+    [
+      "Zone_MidEast",
+      "Zone_SouthEast",
+      6.8
+    ],
+    [
+      "Zone_MidWest",
+      "Zone_West",
+      5.2
+    ],
+    [
+      "Zone_MidWest",
+      "Zone_NorthWest",
+      6.4
+    ],
+    [
+      "Zone_MidWest",
+      "Zone_SouthWest",
+      6.0
+    ],
+    [
+      "Zone_NorthWest",
+      "Zone_North",
+      6.2
+    ],
+    [
+      "Zone_North",
+      "Zone_NorthEast",
+      6.0
+    ],
+    [
+      "Zone_NorthEast",
+      "Zone_East",
+      7.1
+    ],
+    [
+      "Zone_East",
+      "Zone_SouthEast",
+      6.9
+    ],
+    [
+      "Zone_SouthEast",
+      "Zone_South",
+      6.3
+    ],
+    [
+      "Zone_South",
+      "Zone_SouthWest",
+      6.7
+    ],
+    [
+      "Zone_SouthWest",
+      "Zone_West",
+      7.0
+    ],
+    [
+      "Zone_West",
+      "Zone_NorthWest",
+      6.8
+    ]
+  ],
+  "adjacency": {
+    "Hub_Central": {
+      "Zone_MidNorth": 4.2,
+      "Zone_MidSouth": 4.5,
+      "Zone_MidEast": 3.8,
+      "Zone_MidWest": 3.5
+    },
+    "Zone_MidNorth": {
+      "Hub_Central": 4.2,
+      "Zone_North": 4.8,
+      "Zone_NorthEast": 6.1,
+      "Zone_NorthWest": 5.9
+    },
+    "Zone_MidSouth": {
+      "Hub_Central": 4.5,
+      "Zone_South": 4.6,
+      "Zone_SouthEast": 5.8,
+      "Zone_SouthWest": 6.2
+    },
+    "Zone_MidEast": {
+      "Hub_Central": 3.8,
+      "Zone_East": 5.0,
+      "Zone_NorthEast": 6.5,
+      "Zone_SouthEast": 6.8
+    },
+    "Zone_MidWest": {
+      "Hub_Central": 3.5,
+      "Zone_West": 5.2,
+      "Zone_NorthWest": 6.4,
+      "Zone_SouthWest": 6.0
+    },
+    "Zone_North": {
+      "Zone_MidNorth": 4.8,
+      "Zone_NorthWest": 6.2,
+      "Zone_NorthEast": 6.0
+    },
+    "Zone_NorthEast": {
+      "Zone_MidNorth": 6.1,
+      "Zone_MidEast": 6.5,
+      "Zone_North": 6.0,
+      "Zone_East": 7.1
+    },
+    "Zone_NorthWest": {
+      "Zone_MidNorth": 5.9,
+      "Zone_MidWest": 6.4,
+      "Zone_North": 6.2,
+      "Zone_West": 6.8
+    },
+    "Zone_South": {
+      "Zone_MidSouth": 4.6,
+      "Zone_SouthEast": 6.3,
+      "Zone_SouthWest": 6.7
+    },
+    "Zone_SouthEast": {
+      "Zone_MidSouth": 5.8,
+      "Zone_MidEast": 6.8,
+      "Zone_East": 6.9,
+      "Zone_South": 6.3
+    },
+    "Zone_SouthWest": {
+      "Zone_MidSouth": 6.2,
+      "Zone_MidWest": 6.0,
+      "Zone_South": 6.7,
+      "Zone_West": 7.0
+    },
+    "Zone_East": {
+      "Zone_MidEast": 5.0,
+      "Zone_NorthEast": 7.1,
+      "Zone_SouthEast": 6.9
+    },
+    "Zone_West": {
+      "Zone_MidWest": 5.2,
+      "Zone_SouthWest": 7.0,
+      "Zone_NorthWest": 6.8
+    }
+  }
+}

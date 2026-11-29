@@ -1,0 +1,101 @@
+parcel_id,customer_name,destination,destination_name,item_description,weight_kg,value,priority,deadline_hours,fragile
+PKG-1001,Priya Gupta,Zone_South,South Tech Park,Textbooks,14,24,2,6.9,False
+PKG-1002,Karan Deshmukh,Zone_North,North Business District,Specialty Food Pack,6,62,2,8.7,True
+PKG-1003,Aarav Nair,Zone_South,South Tech Park,Precision Tools,20,100,3,4.3,True
+PKG-1004,Priya Verma,Zone_MidNorth,Mid-North Transit Station,Automotive Parts,5,22,2,12.3,False
+PKG-1005,Tanvi Gupta,Zone_SouthWest,South-West Airport Cargo,Precision Tools,2,253,5,1.6,True
+PKG-1006,Karan Sharma,Zone_SouthEast,South-East Medical Center,Smart Home Device,17,141,3,6.7,False
+PKG-1007,Pooja Deshmukh,Zone_MidEast,Mid-East Commercial Plaza,Urgent Legal Documents,2,166,5,2.5,False
+PKG-1008,Aditya Patel,Zone_NorthWest,North-West Suburbs,Precision Tools,11,69,3,5.6,False
+PKG-1009,Karan Sharma,Zone_West,West Harbor & Docks,Medical Supplies,19,66,1,12.7,False
+PKG-1010,Isha Nair,Zone_MidEast,Mid-East Commercial Plaza,Automotive Parts,17,105,4,4.6,False
+PKG-1011,Isha Mehta,Zone_SouthWest,South-West Airport Cargo,Textbooks,6,76,2,13.9,False
+PKG-1012,Priya Sharma,Zone_East,East Residential Heights,Automotive Parts,15,65,2,6.2,False
+PKG-1013,Pooja Sharma,Zone_South,South Tech Park,Urgent Legal Documents,20,31,1,10.1,False
+PKG-1014,Aarav Mehta,Zone_SouthEast,South-East Medical Center,Medical Supplies,3,111,3,6.8,False
+PKG-1015,Aditya Reddy,Zone_North,North Business District,Laptop & Electronics,18,23,2,9.3,False
+PKG-1016,Rahul Joshi,Zone_MidNorth,Mid-North Transit Station,Medical Supplies,5,30,2,11.4,False
+PKG-1017,Arjun Mehta,Zone_NorthEast,North-East University Campus,Textbooks,5,164,4,4.4,False
+PKG-1018,Rohan Mehta,Zone_NorthWest,North-West Suburbs,Textbooks,17,95,1,11.0,False
+PKG-1019,Priya Joshi,Zone_East,East Residential Heights,Precision Tools,15,205,4,2.6,False
+PKG-1020,Pooja Sharma,Zone_East,East Residential Heights,Laboratory Samples,17,85,2,13.0,True
+PKG-1021,Karan Mehta,Zone_South,South Tech Park,Urgent Legal Documents,18,177,4,3.4,False
+PKG-1022,Isha Singh,Zone_NorthWest,North-West Suburbs,Urgent Legal Documents,9,124,3,4.2,True
+PKG-1023,Vikram Sharma,Zone_West,West Harbor & Docks,Apparel & Shoes,9,136,3,4.9,True
+PKG-1024,Karan Mehta,Zone_MidEast,Mid-East Commercial Plaza,Precision Tools,5,154,5,2.9,False
+PKG-1025,Arjun Sharma,Zone_NorthEast,North-East University Campus,Specialty Food Pack,19,221,5,2.0,False
+PKG-1026,Rohan Iyer,Zone_MidNorth,Mid-North Transit Station,Precision Tools,1,275,5,2.6,False
+PKG-1027,Ananya Joshi,Zone_North,North Business District,Textbooks,12,291,5,1.9,False
+PKG-1028,Meera Singh,Zone_SouthWest,South-West Airport Cargo,Textbooks,11,166,5,2.5,True
+PKG-1029,Pooja Nair,Zone_MidEast,Mid-East Commercial Plaza,Textbooks,9,263,5,2.8,False
+PKG-1030,Rahul Gupta,Zone_South,South Tech Park,Medical Supplies,9,101,3,7.3,False
+PKG-1031,Priya Iyer,Zone_SouthEast,South-East Medical Center,Specialty Food Pack,10,61,1,9.7,False
+PKG-1032,Kabir Gupta,Zone_SouthWest,South-West Airport Cargo,Precision Tools,19,148,3,5.4,False
+PKG-1033,Aditya Deshmukh,Zone_North,North Business District,Laptop & Electronics,6,83,1,6.2,False
+PKG-1034,Priya Reddy,Zone_MidEast,Mid-East Commercial Plaza,Smart Home Device,5,48,2,13.0,True
+PKG-1035,Kabir Mehta,Zone_MidWest,Mid-West Downtown,Apparel & Shoes,10,93,4,4.0,False
+PKG-1036,Arjun Singh,Zone_MidSouth,Mid-South Industrial Estate,Textbooks,3,163,5,1.5,False
+PKG-1037,Pooja Sharma,Zone_MidWest,Mid-West Downtown,Medical Supplies,1,85,3,6.7,False
+PKG-1038,Sneha Joshi,Zone_MidEast,Mid-East Commercial Plaza,Specialty Food Pack,7,79,2,10.0,False
+PKG-1039,Rahul Verma,Zone_SouthWest,South-West Airport Cargo,Laboratory Samples,20,84,3,6.2,True
+PKG-1040,Arjun Nair,Zone_SouthWest,South-West Airport Cargo,Laboratory Samples,4,75,1,10.6,False
+PKG-1041,Rohan Reddy,Zone_East,East Residential Heights,Specialty Food Pack,7,24,2,13.8,True
+PKG-1042,Rahul Nair,Zone_North,North Business District,Medical Supplies,1,130,3,6.6,True
+PKG-1043,Isha Joshi,Zone_SouthEast,South-East Medical Center,Apparel & Shoes,10,56,2,8.4,True
+PKG-1044,Aarav Joshi,Zone_NorthWest,North-West Suburbs,Laboratory Samples,5,88,3,4.9,False
+PKG-1045,Pooja Nair,Zone_MidEast,Mid-East Commercial Plaza,Medical Supplies,7,123,3,4.3,False
+PKG-1046,Rohan Reddy,Zone_MidSouth,Mid-South Industrial Estate,Laboratory Samples,4,65,2,7.0,False
+PKG-1047,Aarav Reddy,Zone_MidEast,Mid-East Commercial Plaza,Medical Supplies,12,69,2,8.9,True
+PKG-1048,Ananya Iyer,Zone_MidNorth,Mid-North Transit Station,Textbooks,11,142,4,2.7,True
+PKG-1049,Pooja Patel,Zone_SouthWest,South-West Airport Cargo,Urgent Legal Documents,5,161,5,2.7,False
+PKG-1050,Priya Verma,Zone_East,East Residential Heights,Textbooks,8,85,3,5.7,True
+PKG-1051,Priya Patel,Zone_South,South Tech Park,Apparel & Shoes,15,100,4,2.7,False
+PKG-1052,Vikram Singh,Zone_West,West Harbor & Docks,Medical Supplies,14,31,2,11.4,False
+PKG-1053,Karan Chopra,Zone_SouthEast,South-East Medical Center,Medical Supplies,12,135,5,1.5,False
+PKG-1054,Rahul Verma,Zone_West,West Harbor & Docks,Smart Home Device,10,20,2,7.0,False
+PKG-1055,Aditya Nair,Zone_MidEast,Mid-East Commercial Plaza,Medical Supplies,12,73,2,11.0,False
+PKG-1056,Neha Deshmukh,Zone_NorthWest,North-West Suburbs,Automotive Parts,1,120,5,1.7,True
+PKG-1057,Arjun Joshi,Zone_East,East Residential Heights,Smart Home Device,20,33,2,9.6,False
+PKG-1058,Vikram Nair,Zone_MidNorth,Mid-North Transit Station,Textbooks,3,65,2,7.6,False
+PKG-1059,Neha Chopra,Zone_MidEast,Mid-East Commercial Plaza,Medical Supplies,18,53,2,9.1,False
+PKG-1060,Sneha Singh,Zone_NorthWest,North-West Suburbs,Urgent Legal Documents,6,97,1,7.1,False
+PKG-1061,Ananya Verma,Zone_NorthWest,North-West Suburbs,Textbooks,2,52,2,8.9,True
+PKG-1062,Aditya Mehta,Zone_MidEast,Mid-East Commercial Plaza,Automotive Parts,4,174,4,3.8,False
+PKG-1063,Neha Reddy,Zone_West,West Harbor & Docks,Urgent Legal Documents,1,99,1,12.7,False
+PKG-1064,Arjun Deshmukh,Zone_MidNorth,Mid-North Transit Station,Medical Supplies,6,219,5,2.8,False
+PKG-1065,Vikram Singh,Zone_North,North Business District,Laptop & Electronics,14,30,2,12.4,False
+PKG-1066,Aditya Nair,Zone_East,East Residential Heights,Urgent Legal Documents,13,126,5,1.6,False
+PKG-1067,Arjun Gupta,Zone_MidWest,Mid-West Downtown,Automotive Parts,2,138,4,4.2,False
+PKG-1068,Karan Sharma,Zone_MidNorth,Mid-North Transit Station,Textbooks,5,45,2,8.3,True
+PKG-1069,Tanvi Sharma,Zone_SouthEast,South-East Medical Center,Laptop & Electronics,3,159,5,2.6,False
+PKG-1070,Priya Mehta,Zone_West,West Harbor & Docks,Textbooks,3,84,3,6.3,False
+PKG-1071,Pooja Joshi,Zone_MidEast,Mid-East Commercial Plaza,Urgent Legal Documents,12,47,1,13.6,False
+PKG-1072,Priya Mehta,Zone_NorthEast,North-East University Campus,Laboratory Samples,1,39,2,11.4,True
+PKG-1073,Priya Nair,Zone_MidSouth,Mid-South Industrial Estate,Laptop & Electronics,16,144,3,5.5,False
+PKG-1074,Arjun Nair,Zone_MidNorth,Mid-North Transit Station,Laptop & Electronics,4,39,1,6.3,False
+PKG-1075,Neha Deshmukh,Zone_MidEast,Mid-East Commercial Plaza,Laptop & Electronics,14,195,4,3.2,False
+PKG-1076,Rahul Sharma,Zone_MidWest,Mid-West Downtown,Precision Tools,20,115,4,2.9,False
+PKG-1077,Isha Chopra,Zone_MidEast,Mid-East Commercial Plaza,Apparel & Shoes,16,79,1,9.0,False
+PKG-1078,Neha Mehta,Zone_MidWest,Mid-West Downtown,Specialty Food Pack,19,176,4,4.5,True
+PKG-1079,Priya Deshmukh,Zone_North,North Business District,Textbooks,19,67,1,9.9,False
+PKG-1080,Sneha Verma,Zone_MidNorth,Mid-North Transit Station,Laptop & Electronics,20,69,1,7.9,False
+PKG-1081,Ananya Reddy,Zone_MidEast,Mid-East Commercial Plaza,Apparel & Shoes,8,217,4,4.5,False
+PKG-1082,Pooja Chopra,Zone_NorthEast,North-East University Campus,Urgent Legal Documents,11,150,4,3.7,False
+PKG-1083,Priya Joshi,Zone_MidEast,Mid-East Commercial Plaza,Laptop & Electronics,5,37,2,13.5,False
+PKG-1084,Sneha Chopra,Zone_MidNorth,Mid-North Transit Station,Laboratory Samples,13,153,4,4.5,False
+PKG-1085,Sneha Reddy,Zone_MidEast,Mid-East Commercial Plaza,Laboratory Samples,1,104,3,4.6,False
+PKG-1086,Kabir Singh,Zone_South,South Tech Park,Textbooks,14,210,4,4.6,False
+PKG-1087,Priya Chopra,Zone_SouthEast,South-East Medical Center,Precision Tools,14,173,4,2.7,False
+PKG-1088,Aarav Verma,Zone_North,North Business District,Laboratory Samples,12,50,2,8.6,False
+PKG-1089,Tanvi Joshi,Zone_MidWest,Mid-West Downtown,Laptop & Electronics,11,137,4,3.1,False
+PKG-1090,Kabir Singh,Zone_MidNorth,Mid-North Transit Station,Apparel & Shoes,16,61,3,6.6,False
+PKG-1091,Rohan Gupta,Zone_NorthWest,North-West Suburbs,Specialty Food Pack,18,64,2,11.4,True
+PKG-1092,Ananya Mehta,Zone_East,East Residential Heights,Textbooks,17,85,1,10.8,False
+PKG-1093,Tanvi Verma,Zone_West,West Harbor & Docks,Precision Tools,6,73,2,7.8,True
+PKG-1094,Arjun Verma,Zone_NorthWest,North-West Suburbs,Urgent Legal Documents,17,92,3,4.4,False
+PKG-1095,Ananya Deshmukh,Zone_East,East Residential Heights,Precision Tools,7,74,1,12.9,False
+PKG-1096,Pooja Reddy,Zone_MidSouth,Mid-South Industrial Estate,Laboratory Samples,2,98,3,4.2,False
+PKG-1097,Arjun Joshi,Zone_NorthWest,North-West Suburbs,Laptop & Electronics,12,97,2,6.5,True
+PKG-1098,Aarav Reddy,Zone_SouthEast,South-East Medical Center,Automotive Parts,17,46,2,6.3,False
+PKG-1099,Neha Patel,Zone_NorthWest,North-West Suburbs,Medical Supplies,20,128,3,5.4,False
+PKG-1100,Tanvi Patel,Zone_West,West Harbor & Docks,Specialty Food Pack,11,91,2,11.6,False

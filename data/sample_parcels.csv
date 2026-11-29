@@ -1,0 +1,26 @@
+parcel_id,customer_name,destination,destination_name,item_description,weight_kg,value,priority,deadline_hours,fragile
+PKG-1001,Ananya Sharma,Zone_MidSouth,Mid-South Industrial Estate,Laboratory Samples,9,33,2,7.8,True
+PKG-1002,Pooja Sharma,Zone_North,North Business District,Medical Supplies,3,97,2,7.9,False
+PKG-1003,Vikram Joshi,Zone_MidNorth,Mid-North Transit Station,Automotive Parts,18,135,3,4.9,True
+PKG-1004,Sneha Joshi,Zone_SouthEast,South-East Medical Center,Urgent Legal Documents,11,63,2,7.2,True
+PKG-1005,Arjun Verma,Zone_NorthWest,North-West Suburbs,Precision Tools,12,65,3,5.1,False
+PKG-1006,Ananya Nair,Zone_South,South Tech Park,Apparel & Shoes,18,99,2,12.6,False
+PKG-1007,Vikram Joshi,Zone_South,South Tech Park,Urgent Legal Documents,2,164,4,3.1,True
+PKG-1008,Ananya Nair,Zone_NorthEast,North-East University Campus,Apparel & Shoes,15,131,4,4.6,False
+PKG-1009,Vikram Chopra,Zone_NorthEast,North-East University Campus,Specialty Food Pack,3,128,3,6.5,True
+PKG-1010,Kabir Nair,Zone_NorthEast,North-East University Campus,Specialty Food Pack,18,27,2,11.5,True
+PKG-1011,Karan Nair,Zone_NorthEast,North-East University Campus,Apparel & Shoes,3,92,2,13.3,True
+PKG-1012,Tanvi Nair,Zone_MidNorth,Mid-North Transit Station,Laboratory Samples,15,51,2,8.1,False
+PKG-1013,Aditya Joshi,Zone_MidWest,Mid-West Downtown,Laptop & Electronics,14,88,3,5.6,False
+PKG-1014,Tanvi Verma,Zone_North,North Business District,Smart Home Device,4,74,2,11.0,True
+PKG-1015,Arjun Nair,Zone_MidWest,Mid-West Downtown,Medical Supplies,15,130,3,5.0,False
+PKG-1016,Ananya Chopra,Zone_MidEast,Mid-East Commercial Plaza,Automotive Parts,9,148,5,2.3,False
+PKG-1017,Sneha Reddy,Zone_North,North Business District,Urgent Legal Documents,9,124,3,7.0,False
+PKG-1018,Neha Chopra,Zone_MidEast,Mid-East Commercial Plaza,Laboratory Samples,20,40,2,7.2,False
+PKG-1019,Aarav Iyer,Zone_NorthWest,North-West Suburbs,Automotive Parts,16,66,1,6.9,True
+PKG-1020,Priya Singh,Zone_MidWest,Mid-West Downtown,Laboratory Samples,3,28,1,11.9,True
+PKG-1021,Rohan Chopra,Zone_SouthWest,South-West Airport Cargo,Textbooks,18,97,2,8.1,True
+PKG-1022,Vikram Joshi,Zone_NorthEast,North-East University Campus,Laboratory Samples,13,202,4,4.1,False
+PKG-1023,Ananya Singh,Zone_West,West Harbor & Docks,Specialty Food Pack,3,90,2,6.2,False
+PKG-1024,Isha Sharma,Zone_South,South Tech Park,Apparel & Shoes,2,24,2,6.5,True
+PKG-1025,Isha Gupta,Zone_MidNorth,Mid-North Transit Station,Smart Home Device,16,93,2,10.3,False
