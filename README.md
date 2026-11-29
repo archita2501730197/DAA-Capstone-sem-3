@@ -1,7 +1,11 @@
 # ROUTEX – Smart Courier & Logistics Optimization Platform
 ### Design and Analysis of Algorithms (DAA) Capstone Project • 100 Marks Evaluation
 **Tagline:** *"Smarter Packing. Shorter Routes. Faster Deliveries."*  
-**Technology Stack:** Python 3, Streamlit, Pandas, Plotly, NetworkX (visualization only), Matplotlib, ReportLab, Pytest
+**Technology Stack:** Python 3, Streamlit, Pandas, Plotly, NetworkX (visualization only), Matplotlib, ReportLab, Pytest  
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://daa-capstone-sem-3-ixef9u4sukar7dgsqgdhcv.streamlit.app/)
+
+> 🚀 **Live Demo:** [https://daa-capstone-sem-3-ixef9u4sukar7dgsqgdhcv.streamlit.app/](https://daa-capstone-sem-3-ixef9u4sukar7dgsqgdhcv.streamlit.app/)
 
 ---
 
